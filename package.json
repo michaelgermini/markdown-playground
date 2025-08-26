@@ -1,0 +1,55 @@
+{
+  "name": "markdown-playground",
+  "version": "1.0.0",
+  "description": "Un éditeur Markdown interactif et moderne pour tester et expérimenter avec la syntaxe Markdown",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "npx http-server -p 8000 -o",
+    "test": "echo \"No tests specified\" && exit 0",
+    "lint": "echo \"No linter configured\" && exit 0",
+    "build": "echo \"No build process needed\" && exit 0"
+  },
+  "keywords": [
+    "markdown",
+    "editor",
+    "playground",
+    "interactive",
+    "preview",
+    "html",
+    "css",
+    "javascript",
+    "web",
+    "frontend"
+  ],
+  "author": {
+    "name": "Markdown Playground Team",
+    "email": "contact@markdown-playground.com",
+    "url": "https://github.com/username/markdown-playground"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/username/markdown-playground.git"
+  },
+  "bugs": {
+    "url": "https://github.com/username/markdown-playground/issues"
+  },
+  "homepage": "https://github.com/username/markdown-playground#readme",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ],
+  "dependencies": {},
+  "funding": {
+    "type": "individual",
+    "url": "https://github.com/sponsors/username"
+  }
+}

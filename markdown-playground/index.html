@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎮 Markdown Playground - Interactive Testing Zone</title>
+    
+    <!-- CDN Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1/prism.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/prismjs@1/themes/prism-tomorrow.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎮 Markdown Playground</h1>
+            <p>Interactive testing zone to experiment with Markdown</p>
+        </div>
+
+        <div class="controls">
+            <div class="control-group">
+                <label for="theme">🎨 Theme</label>
+                <select id="theme">
+                    <option value="light">Light</option>
+                    <option value="dark">Dark</option>
+                </select>
+            </div>
+            
+            <div class="control-group">
+                <label for="font-size">📝 Font Size</label>
+                <select id="font-size">
+                    <option value="12">Small (12px)</option>
+                    <option value="14" selected>Medium (14px)</option>
+                    <option value="16">Large (16px)</option>
+                    <option value="18">Extra Large (18px)</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="examples">
+            <h3>🎯 Quick Examples</h3>
+            <div class="examples-grid">
+                <button class="example-btn" onclick="loadExample('basic')">Basic Formatting</button>
+                <button class="example-btn" onclick="loadExample('tables')">Tables</button>
+                <button class="example-btn" onclick="loadExample('code')">Code Blocks</button>
+                <button class="example-btn" onclick="loadExample('links')">Links & Images</button>
+                <button class="example-btn" onclick="loadExample('lists')">Lists</button>
+                <button class="example-btn" onclick="loadExample('github')">GitHub GFM</button>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="panel">
+                <div class="panel-header">
+                    <h3>📝 Markdown Editor</h3>
+                    <div class="panel-actions">
+                        <button class="btn" onclick="clearEditor()">Clear</button>
+                        <button class="btn" onclick="validateMarkdown()">Validate</button>
+                        <button class="btn" onclick="downloadMarkdown()">Download .md</button>
+                    </div>
+                </div>
+                <textarea id="editor" placeholder="Start writing your Markdown here..."></textarea>
+            </div>
+
+            <div class="panel">
+                <div class="panel-header">
+                    <h3>👁️ Live Preview</h3>
+                    <div class="panel-actions">
+                        <button class="btn" onclick="downloadHTML()">Download .html</button>
+                    </div>
+                </div>
+                <div id="preview"></div>
+            </div>
+        </div>
+
+        <div class="stats">
+            <div class="stat-item">
+                <div class="stat-number" id="word-count">0</div>
+                <div class="stat-label">Words</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" id="char-count">0</div>
+                <div class="stat-label">Characters</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" id="line-count">0</div>
+                <div class="stat-label">Lines</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" id="heading-count">0</div>
+                <div class="stat-label">Headings</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom JavaScript -->
+    <script src="js/app.js"></script>
+</body>
+</html>

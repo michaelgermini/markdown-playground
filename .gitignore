@@ -1,0 +1,60 @@
+# ===== FICHIERS SYSTÈME =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== ÉDITEURS ET IDEs =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ===== FICHIERS TEMPORAIRES =====
+*.tmp
+*.temp
+*.log
+*.cache
+
+# ===== FICHIERS DE BUILD =====
+dist/
+build/
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ===== FICHIERS DE CONFIGURATION LOCALE =====
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ===== FICHIERS DE BACKUP =====
+*.bak
+*.backup
+*.old
+
+# ===== FICHIERS DE DONNÉES UTILISATEUR =====
+user-settings.json
+local-config.json
+
+# ===== FICHIERS DE TEST =====
+coverage/
+.nyc_output/
+
+# ===== FICHIERS DE DÉPLOIEMENT =====
+*.zip
+*.tar.gz
+
+# ===== FICHIERS SPÉCIFIQUES AU PROJET =====
+# Fichiers de téléchargement générés par l'application
+downloads/
+exports/
+
+# ===== FICHIERS DE SÉCURITÉ =====
+*.key
+*.pem
+*.p12
+*.pfx
