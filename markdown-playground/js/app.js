@@ -190,7 +190,387 @@ function example() {
 
 ## Emojis
 
-:smile: :heart: :thumbsup: :rocket: :star: :check: :warning: :x:`
+:smile: :heart: :thumbsup: :rocket: :star: :check: :warning: :x:`,
+
+    math: `# Mathematical Expressions
+
+## Inline Math
+
+The quadratic formula is: $x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$
+
+## Block Math
+
+The Pythagorean theorem states:
+
+$$a^2 + b^2 = c^2$$
+
+## Complex Equations
+
+The Euler's identity:
+
+$$e^{i\\pi} + 1 = 0$$
+
+## Matrix
+
+$$
+\\begin{pmatrix}
+a & b \\\\
+c & d
+\\end{pmatrix}
+$$
+
+## Summation
+
+$$\\sum_{i=1}^{n} x_i = x_1 + x_2 + \\cdots + x_n$$
+
+## Integration
+
+$$\\int_{a}^{b} f(x) dx = F(b) - F(a)$$`,
+
+    resume: `# Professional Resume Template
+
+## John Doe
+**Software Engineer** | john.doe@email.com | +1 (555) 123-4567
+
+---
+
+## Professional Summary
+Experienced software engineer with 5+ years developing scalable web applications using modern technologies.
+
+## Skills
+- **Programming Languages**: JavaScript, Python, Java, C++
+- **Frameworks**: React, Node.js, Django, Spring Boot
+- **Databases**: PostgreSQL, MongoDB, Redis
+- **Tools**: Git, Docker, AWS, Jenkins
+
+## Work Experience
+
+### Senior Software Engineer | Tech Corp | 2021-Present
+- Led development of microservices architecture
+- Mentored junior developers
+- Improved system performance by 40%
+
+### Software Engineer | Startup Inc | 2019-2021
+- Developed RESTful APIs
+- Implemented CI/CD pipelines
+- Collaborated with cross-functional teams
+
+## Education
+**Bachelor of Science in Computer Science**  
+University of Technology | 2015-2019
+
+## Certifications
+- AWS Certified Solutions Architect
+- Google Cloud Professional Developer
+- Certified Scrum Master (CSM)`,
+
+    blog: `# My First Blog Post
+
+*Published on August 26, 2024*
+
+## Introduction
+
+Welcome to my blog! Today I want to share my thoughts on modern web development and the tools that make it exciting.
+
+## The Rise of Modern Frameworks
+
+In recent years, we've seen an explosion of JavaScript frameworks. Each one promises to solve different problems:
+
+### React
+- **Pros**: Large ecosystem, great documentation
+- **Cons**: Learning curve, frequent updates
+
+### Vue.js
+- **Pros**: Gentle learning curve, excellent documentation
+- **Cons**: Smaller ecosystem compared to React
+
+### Angular
+- **Pros**: Full-featured, enterprise-ready
+- **Cons**: Steep learning curve, opinionated
+
+## Code Example
+
+Here's a simple React component:
+
+\`\`\`jsx
+function Welcome({ name }) {
+  return <h1>Hello, {name}!</h1>;
+}
+\`\`\`
+
+## Conclusion
+
+The choice of framework depends on your specific needs. Don't get caught up in the hype - choose what works best for your project.
+
+---
+
+*What's your favorite framework? Let me know in the comments!*`,
+
+    documentation: `# API Documentation
+
+## Overview
+This API provides endpoints for managing user data and authentication.
+
+## Base URL
+\`https://api.example.com/v1\`
+
+## Authentication
+All requests require an API key in the header:
+\`\`\`
+Authorization: Bearer YOUR_API_KEY
+\`\`\`
+
+## Endpoints
+
+### Get Users
+\`\`\`http
+GET /users
+\`\`\`
+
+**Response:**
+\`\`\`json
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "email": "john@example.com"
+    }
+  ]
+}
+\`\`\`
+
+### Create User
+\`\`\`http
+POST /users
+Content-Type: application/json
+
+{
+  "name": "Jane Doe",
+  "email": "jane@example.com"
+}
+\`\`\`
+
+## Error Codes
+| Code | Description |
+|------|-------------|
+| 400 | Bad Request |
+| 401 | Unauthorized |
+| 404 | Not Found |
+| 500 | Internal Server Error |
+
+## Rate Limiting
+- 100 requests per minute
+- 1000 requests per hour`,
+
+    presentation: `# Presentation: Modern Web Development
+
+---
+
+## Slide 1: Introduction
+
+### What We'll Cover
+- Modern JavaScript features
+- Frontend frameworks
+- Backend technologies
+- Deployment strategies
+
+---
+
+## Slide 2: JavaScript Evolution
+
+### ES6+ Features
+- **Arrow Functions**: \`const add = (a, b) => a + b\`
+- **Destructuring**: \`const { name, age } = user\`
+- **Template Literals**: \`Hello \${name}!\`
+- **Async/Await**: Modern promise handling
+
+---
+
+## Slide 3: Frontend Frameworks
+
+### Popular Choices
+1. **React** - Facebook's library
+2. **Vue** - Progressive framework
+3. **Angular** - Google's platform
+
+### Why Use Frameworks?
+- Component reusability
+- State management
+- Performance optimization
+
+---
+
+## Slide 4: Backend Technologies
+
+### Node.js Ecosystem
+- Express.js for APIs
+- MongoDB for data
+- Redis for caching
+
+### Alternative Stacks
+- Python (Django/Flask)
+- Ruby (Rails)
+- Java (Spring)
+
+---
+
+## Slide 5: Deployment
+
+### Modern Options
+- **Vercel** - Frontend deployment
+- **Netlify** - Static sites
+- **Heroku** - Full-stack apps
+- **AWS** - Enterprise solutions
+
+---
+
+## Thank You!
+
+### Questions?
+Contact: developer@example.com
+
+*Slides available at: github.com/username/presentation*`,
+
+    recipe: `# Grandma's Chocolate Chip Cookies
+
+*Preparation time: 30 minutes | Cooking time: 12 minutes | Servings: 24 cookies*
+
+## Ingredients
+
+### Dry Ingredients
+- 2 1/4 cups all-purpose flour
+- 1 tsp baking soda
+- 1 tsp salt
+- 1 cup (2 sticks) butter, softened
+- 3/4 cup granulated sugar
+- 3/4 cup packed brown sugar
+
+### Wet Ingredients
+- 2 large eggs
+- 2 tsp vanilla extract
+- 2 cups chocolate chips
+
+## Instructions
+
+### Step 1: Preheat Oven
+1. Preheat oven to **375°F (190°C)**
+2. Line baking sheets with parchment paper
+
+### Step 2: Mix Dry Ingredients
+1. In a medium bowl, whisk together:
+   - Flour
+   - Baking soda
+   - Salt
+
+### Step 3: Cream Butter and Sugars
+1. In a large bowl, beat butter until creamy
+2. Add granulated and brown sugars
+3. Beat until light and fluffy
+
+### Step 4: Add Wet Ingredients
+1. Beat in eggs one at a time
+2. Stir in vanilla extract
+3. Gradually mix in dry ingredients
+4. Fold in chocolate chips
+
+### Step 5: Bake
+1. Drop rounded tablespoons onto baking sheets
+2. Bake for **10-12 minutes** until golden brown
+3. Cool on baking sheets for 2 minutes
+4. Transfer to wire racks
+
+## Tips
+> 💡 **Pro tip**: For chewier cookies, refrigerate the dough for 24 hours before baking!
+
+## Nutrition Facts
+| Serving Size | Calories | Fat | Carbs | Protein |
+|-------------|----------|-----|-------|---------|
+| 1 cookie | 150 | 8g | 18g | 2g |
+
+## Storage
+Store in an airtight container at room temperature for up to **1 week**.
+
+---
+
+*Enjoy with a glass of cold milk! 🥛🍪*`,
+
+    travel: `# Travel Guide: Paris, France
+
+*Last updated: August 2024*
+
+## 🗺️ Overview
+Paris, the City of Light, offers an unforgettable blend of history, culture, and romance.
+
+## 🏛️ Must-See Attractions
+
+### Eiffel Tower
+- **Location**: Champ de Mars
+- **Best time**: Sunset for golden hour photos
+- **Tip**: Book tickets online to avoid queues
+- **Cost**: €26 for adults
+
+### Louvre Museum
+- **Highlights**: Mona Lisa, Venus de Milo
+- **Opening hours**: 9 AM - 6 PM (closed Tuesdays)
+- **Free entry**: First Sunday of each month
+
+### Notre-Dame Cathedral
+- **Status**: Currently under restoration
+- **Architecture**: Gothic masterpiece
+- **History**: Built between 1163-1345
+
+## 🍽️ Food & Dining
+
+### Traditional French Cuisine
+1. **Croissants** - Best at local bakeries
+2. **Escargots** - Try at L'Escargot Montorgueil
+3. **Coq au Vin** - Classic French dish
+4. **Macarons** - Ladurée is famous
+
+### Budget Eats
+- **Street crepes**: €3-5
+- **Baguette sandwiches**: €4-6
+- **Market food**: Fresh and affordable
+
+## 🚇 Getting Around
+
+### Public Transportation
+- **Metro**: €1.90 per ticket
+- **Bus**: Same ticket as metro
+- **RER**: For airport and suburbs
+
+### Walking
+> 💡 **Pro tip**: Paris is best explored on foot! Most attractions are within walking distance.
+
+## 🏨 Accommodation
+
+### Budget Options
+- **Hostels**: €25-40/night
+- **Budget hotels**: €60-100/night
+
+### Mid-Range
+- **Boutique hotels**: €150-250/night
+- **Airbnb**: €80-150/night
+
+## 📸 Photo Spots
+1. **Trocadéro** - Best Eiffel Tower view
+2. **Montmartre** - Artistic neighborhood
+3. **Seine River** - Romantic walks
+4. **Champs-Élysées** - Famous avenue
+
+## 💰 Budget Planning
+| Category | Daily Budget |
+|----------|-------------|
+| Accommodation | €80-150 |
+| Food | €30-60 |
+| Transportation | €10-15 |
+| Attractions | €20-40 |
+| **Total** | **€140-265** |
+
+---
+
+*Bon voyage! 🇫🇷✨*`
 };
 
 // ===== FONCTIONS PRINCIPALES =====

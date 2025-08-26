@@ -11,6 +11,14 @@ et ce projet adhère au [Semantic Versioning](https://semver.org/lang/fr/).
 - Structure de projet modulaire avec fichiers séparés
 - Documentation complète avec README et guides
 - Fichiers de configuration Git (.gitignore, LICENSE, etc.)
+- **8 nouveaux exemples Markdown** :
+  - Math Equations (expressions LaTeX)
+  - Resume Template (CV professionnel)
+  - Blog Post (article de blog)
+  - API Documentation (docs techniques)
+  - Presentation (slides)
+  - Recipe (recette de cuisine)
+  - Travel Guide (guide de voyage)
 
 ## [1.0.0] - 2024-08-26
 
