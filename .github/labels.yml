@@ -1,0 +1,55 @@
+labels:
+  - name: bug
+    color: d73a4a
+    description: Something isn't working
+  - name: enhancement
+    color: a2eeef
+    description: New feature or request
+  - name: documentation
+    color: 0075ca
+    description: Improvements or additions to documentation
+  - name: good first issue
+    color: 7057ff
+    description: Good for newcomers
+  - name: help wanted
+    color: 008672
+    description: Extra attention is needed
+  - name: invalid
+    color: e4e669
+    description: Something doesn't seem right
+  - name: question
+    color: d876e3
+    description: Further information is requested
+  - name: wontfix
+    color: ffeaa7
+    description: This will not be worked on
+  - name: needs-triage
+    color: ffb366
+    description: Needs to be reviewed
+  - name: priority-high
+    color: ff0000
+    description: High priority issue
+  - name: priority-medium
+    color: ff9900
+    description: Medium priority issue
+  - name: priority-low
+    color: 00ff00
+    description: Low priority issue
+  - name: ui/ux
+    color: 8b5cf6
+    description: User interface or user experience related
+  - name: performance
+    color: 10b981
+    description: Performance improvements
+  - name: security
+    color: ef4444
+    description: Security related issues
+  - name: accessibility
+    color: 06b6d4
+    description: Accessibility improvements
+  - name: mobile
+    color: f59e0b
+    description: Mobile specific issues
+  - name: desktop
+    color: 84cc16
+    description: Desktop specific issues
