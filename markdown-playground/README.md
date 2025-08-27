@@ -5,7 +5,7 @@ Un éditeur Markdown interactif et moderne pour tester et expérimenter avec la 
 ## ✨ Fonctionnalités
 
 - **Éditeur en temps réel** avec preview instantanée
-- **14 exemples prêts à l'emploi** (Basic, Tables, Code, Links, Lists, GitHub GFM, Math, Resume, Blog, API Docs, Presentation, Recipe, Travel Guide)
+- **20 exemples prêts à l'emploi** (Basic, Tables, Code, Links, Lists, GitHub GFM, Math, Resume, Blog, API Docs, Presentation, Recipe, Travel Guide, Meeting Notes, Newsletter, Portfolio, Tutorial, Changelog)
 - **Thèmes** : Mode clair et sombre
 - **Taille de police** ajustable
 - **Statistiques en temps réel** (mots, caractères, lignes, titres)
@@ -63,6 +63,11 @@ markdown-playground/
 11. **Presentation** : Slides de présentation
 12. **Recipe** : Recette de cuisine avec instructions
 13. **Travel Guide** : Guide de voyage détaillé
+14. **Meeting Notes** : Notes de réunion avec action items
+15. **Newsletter** : Newsletter technique avec sections variées
+16. **Portfolio** : Portfolio développeur professionnel
+17. **Tutorial** : Tutoriel complet avec code et explications
+18. **Changelog** : Changelog détaillé avec versions
 
 ## 🛠️ Technologies Utilisées
 
